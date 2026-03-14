@@ -1,4 +1,4 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, Link } from '@tanstack/react-router'
 import logo from '../../logo.svg'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { DollarSignIcon, LucideArrowBigRight } from 'lucide-react'
@@ -17,6 +17,7 @@ import {
   type ChartConfig,
 } from "@/components/ui/chart"
 import { Bar, BarChart, CartesianGrid, XAxis } from "recharts"
+import { Button } from '@/components/ui/button';
 
 export const Route = createFileRoute('/_authenticated/')({
   component: App,
@@ -54,94 +55,59 @@ const chartConfig = {
   }
 } satisfies ChartConfig
 
+// ...existing code...
 export default function StatusPieChart() {
   return (
-    // <Card className="w-full bg-transparent border-none shadow-none">
-    //   {/* <CardHeader>
-    //     <CardTitle className="text-lg">Transaction Status</CardTitle>
-    //   </CardHeader> */}
-    //   <CardContent className="h-full flex">
-        <div className="grid xs:grid-cols-1 sm:grid-cols-1 md:grid-cols-2 gap-2 items-center">
+    <div className="grid xs:grid-cols-1 sm:grid-cols-1 md:grid-cols-2 gap-2 items-center">
+      <div className="w-full max-w-[320px] aspect-square justify-self-center">
+        <ResponsiveContainer width="100%" height="100%">
+          <PieChart>
+            <Pie
+              data={data}
+              cx="50%"
+              cy="50%"
+              innerRadius="58%"
+              outerRadius="82%"
+              dataKey="value"
+            >
+              {data.map((_, index) => (
+                <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
+              ))}
 
+              <Label
+                content={({ viewBox }) => {
+                  if (viewBox && "cx" in viewBox && "cy" in viewBox) {
+                    return (
+                      <text dominantBaseline="middle" textAnchor="middle" x={viewBox.cx} y={viewBox.cy}>
+                        <tspan className="fill-foreground text-2xl font-bold" x={viewBox.cx} y={viewBox.cy}>
+                          $338
+                        </tspan>
+                        <tspan className="fill-muted-foreground text-[10px]" x={viewBox.cx} y={(viewBox.cy || 0) + 22}>
+                          of $975 limit
+                        </tspan>
+                      </text>
+                    )
+                  }
+                }}
+              />
+            </Pie>
+            <Tooltip />
+          </PieChart>
+        </ResponsiveContainer>
+      </div>
 
-          <div className='h-60 w-60 justify-self-center'>
-
-            <ResponsiveContainer width="100%" height="100%" className={'flex flex-row'}>
-              {/* <ChartContainer className="flex aspect-square w-100 h-100" config={chartConfig}> */}
-
-                <PieChart>
-                  <Pie
-                    data={data}
-                    cx="50%"
-                    cy="50%"
-                    innerRadius={80}
-                    outerRadius={120}
-                    // paddingAngle={4}
-                    dataKey="value"
-                  >
-                    {data.map((_, index) => (
-                      <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
-                    ))}
-
-                    <Label
-                      content={({ viewBox }) => {
-                        if (viewBox && "cx" in viewBox && "cy" in viewBox) {
-                          return (
-                            <text
-                              dominantBaseline="middle"
-                              textAnchor="middle"
-                              x={viewBox.cx}
-                              y={viewBox.cy}
-                            >
-                              <tspan
-                                className="fill-foreground text-2xl font-bold"
-                                x={viewBox.cx}
-                                y={viewBox.cy}
-                              >
-                                $338
-                              </tspan>
-                              <tspan
-                                className="fill-muted-foreground text-[10px]"
-                                x={viewBox.cx}
-                                y={(viewBox.cy || 0) + 22}
-                              >
-                                of $975 limit
-                              </tspan>
-                            </text>
-                          )
-                        }
-                      }}
-                    />
-                  </Pie>
-                  <Tooltip />
-                  {/* <ChartLegend 
-                    className='-translate-y-2 flex-col gap-2 *:basis-1/4 *:justify-center'
-                    content={props=>(<ChartLegendContent nameKey="browser" payload={props.payload} verticalAlign={props.verticalAlign}/>)}/> */}
-                  {/* <Legend layout='vertical' verticalAlign="middle" align='right' className='flex flex-col' height={36} /> */}
-                </PieChart>
-                
-              {/* </ChartContainer> */}
-            </ResponsiveContainer>
-
-            </div>
-          <div className=' gap-4 grid grid-cols-2 xs:grid-cols-2 sm:grid-cols-4 md:grid-cols-1 justify-self-center-safe'>
-              {
-                data.map((val)=> (
-                  <div className={`flex flex-col pl-3 border-l-4 text-left`} style={{ borderLeftColor: val.fill }}>
-                    <p className='text-[10px]'>{val.name}</p>
-                    <p className='text-sm font-bold'>${val.value}</p>
-
-                  </div>
-                ))
-              }
-
-            </div>
-            </div>
-
-    //   </CardContent>
-    // </Card>
-  );
+      <div className="gap-4 grid grid-cols-2 xs:grid-cols-2 sm:grid-cols-4 md:grid-cols-1 justify-self-center-safe">
+        {data.map((val) => (
+          <div key={val.name} className="flex flex-col pl-3 border-l-4 text-left" style={{ borderLeftColor: val.fill }}>
+            <p className="text-[10px]">{val.name}</p>
+            <p className="text-sm font-bold">${val.value}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
 }
+// ...existing code...
 
 
 
@@ -211,16 +177,18 @@ function App() {
             <div className='flex w-full h-fit flex-col gap-4'>
               {/* Pots */}
               <div className='flex flex-col p-6 bg-white rounded-md'>
-                <div className='flex w-full justify-between'>
+                <div className='flex w-full justify-between items-center'>
 
                   <p className='text-left scroll-m-20 text-[14px] font-bold tracking-tight'>Pots</p>
-                  <div className='flex items-center gap-1'>
-                    <p className='text-small text-left'>See details</p>
-                    <LucideArrowBigRight size={10}/>
-                  </div>
+                  <Link to='/pots'>
+                    <Button variant={'ghost'} className='cursor-pointer'>
+                      <p className='text-small text-left'>See details</p>
+                      <LucideArrowBigRight size={10}/>
+                    </Button>
+                  </Link>
                 </div>
 
-                <div className='grid grid-cols-1 md:grid-cols-2 mt-4 gap-2'>
+                <div className='grid grid-cols-1 md:grid-cols-2 mt-6 gap-2'>
                   <div className="flex items-center bg-beige-100 px-5 pt-4 pb-3 rounded-md gap-4">
                     <img src='/images/money-jar.svg' alt='money jar' height={20} width={20}/>
                     <div className="flex flex-col">
@@ -267,10 +235,12 @@ function App() {
               <div className="flex flex-col p-6 bg-white rounded-md">
                 <div className="flex justify-between mb-4">
                   <p className='text-[14px] font-bold text-left'>Transactions</p>
-                  <div className="flex gap-1 items-center">
-                    <p className='text-small text-left'>View All</p>
-                    <LucideArrowBigRight size={10}/>
-                  </div>
+                  <Link to='/transactions'>
+                    <Button variant={'ghost'} className='cursor-pointer'>
+                      <p className='text-small text-left'>View all</p>
+                      <LucideArrowBigRight size={10}/>
+                    </Button>
+                  </Link>
                 </div>
                 <div className="flex flex-col gap-6">
                   <div className='flex justify-between border-b border-gray-100 pb-2 '>
@@ -338,10 +308,12 @@ function App() {
             <div className='flex flex-col w-full h-fit bg-white p-6 rounded-md'>
               <div className='flex w-full justify-between'>
                 <p className='text-left scroll-m-20 text-medium font-bold tracking-tight'>Budgets</p>
-                <div className='flex items-center gap-1'>
-                  <p className='text-small text-left'>See details</p>
-                  <LucideArrowBigRight size={10}/>
-                </div>
+                  <Link to='/budgets'>
+                    <Button variant={'ghost'} className='cursor-pointer'>
+                      <p className='text-small text-left'>See details</p>
+                      <LucideArrowBigRight size={10}/>
+                    </Button>
+                  </Link>
               </div>
               <StatusPieChart/>
             
@@ -352,10 +324,12 @@ function App() {
             <div className="grid grid-cols-1 h-fit bg-white p-6 rounded-md">
               <div className='flex w-full justify-between mb-4'>
                 <p className='text-left scroll-m-20 text-medium font-bold tracking-tight'>Recurring Bills</p>
-                <div className='flex items-center gap-1'>
-                  <p className='text-small text-left'>See details</p>
-                  <LucideArrowBigRight size={10}/>
-                </div>
+                  <Link to='/recurring-bills'>
+                    <Button variant={'ghost'} className='cursor-pointer'>
+                      <p className='text-small text-left'>See details</p>
+                      <LucideArrowBigRight size={10}/>
+                    </Button>
+                  </Link>
               </div>
               <div className="grid grid-cols-1 gap-2">
                 <div className="flex justify-between bg-beige-100 p-4 rounded-md border-l-4 border-secondary-green text-small">

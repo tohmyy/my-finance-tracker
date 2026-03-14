@@ -48,45 +48,17 @@ const data: Transactions[] = [
   {id:4, receipient: "Ethan Clark", category:"Dining Out", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 4.jpg" },
   {id:5, receipient: "James Thompson", category:"Bills", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 5.jpg" },
   {id:6, receipient: "Yuna Kim", category:"Dining Out", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 6.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-  {id:7, receipient: "Mason Martinez ", category:"Lifestyle", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 7.jpg" },
-]
+  {id:6, receipient: "Yuna Kim", category:"Dining Out", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 6.jpg" },
+  {id:6, receipient: "Yuna Kim", category:"Dining Out", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 6.jpg" },
+  {id:6, receipient: "Yuna Kim", category:"Dining Out", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 6.jpg" },
+  {id:6, receipient: "Yuna Kim", category:"Dining Out", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 6.jpg" },
+  {id:6, receipient: "Yuna Kim", category:"Dining Out", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 6.jpg" },
+  {id:6, receipient: "Yuna Kim", category:"Dining Out", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 6.jpg" },
+  {id:6, receipient: "Yuna Kim", category:"Dining Out", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 6.jpg" },
+  {id:6, receipient: "Yuna Kim", category:"Dining Out", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 6.jpg" },
+  {id:6, receipient: "Yuna Kim", category:"Dining Out", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 6.jpg" },
+  {id:6, receipient: "Yuna Kim", category:"Dining Out", transaction_date:"19 Aug 2024", amount: "75.50", profile_url:"/images/person/Person 6.jpg" },
+  ]
 
 const columns: ColumnDef<Transactions>[] = [
   {
@@ -176,10 +148,26 @@ type ItemType = {
 
 type SortOption = "date" | "amount" | "category"
 
+const pageIndex = table.getState().pagination.pageIndex
+const pageCount = table.getPageCount()
 
+const getVisiblePages = () => {
+  const delta = 2
+  const range = []
+
+  for (
+    let i = Math.max(0, pageIndex - delta);
+    i <= Math.min(pageCount - 1, pageIndex + delta);
+    i++
+  ) {
+    range.push(i)
+  }
+
+  return range
+}
 
   return (
-    <div className='bg-white p-8'>
+    <div className='bg-white p-8 flex flex-col h-full min-h-0'>
     <div className='flex justify-between'>
       <Field className='justify-start max-w-80'>
         <InputGroup>
@@ -262,8 +250,8 @@ type SortOption = "date" | "amount" | "category"
   
 
     </div>
-    <div className='py-4'>
-      <Table className=" border-0 w-full">
+    <div className='py-4 flex-1 overflow-auto'>
+      <Table className="border-0 w-full">
         <TableHeader>
 
 
@@ -310,36 +298,58 @@ type SortOption = "date" | "amount" | "category"
       <PaginationContent className='flex w-full'>
         <div className='flex flex-1'>
           <PaginationItem>
-            <PaginationPrevious href="#" onClick={()=>table.previousPage()}/>
+           <PaginationPrevious
+              href="#"
+              onClick={(e) => {
+                e.preventDefault()
+                table.previousPage()
+              }}
+              className={!table.getCanPreviousPage() ? "pointer-events-none opacity-50" : ""}
+            />
           </PaginationItem>
         </div>
+
+
+
         <div className='flex justify-center gap-2'>
-          <PaginationItem>
-            <PaginationLink href="#" onClick={()=>table.firstPage()}  isActive>1</PaginationLink>
-          </PaginationItem>
-          <PaginationItem>
-            <PaginationLink href="#" >
-              2
-            </PaginationLink>
-          </PaginationItem>
-          <PaginationItem>
-            <PaginationLink href="#">3</PaginationLink>
-          </PaginationItem>
+          <div className="flex justify-center gap-2">
+            {getVisiblePages().map(page => (
+              <PaginationItem key={page}>
+                <PaginationLink
+                  href="#"
+                  onClick={(e) => {
+                    e.preventDefault()
+                    table.setPageIndex(page)
+                  }}
+                  isActive={page === pageIndex}
+                >
+                  {page + 1}
+                </PaginationLink>
+              </PaginationItem>
+            ))}
+          </div>
           <Popover>
             <PopoverTrigger asChild>
               <PaginationItem>
                 <PaginationEllipsis />
               </PaginationItem>
             </PopoverTrigger>
-            <PopoverContent className='w-40' >
-
-            </PopoverContent>
+            {/* <PopoverContent className='w-40' >
+              
+            </PopoverContent> */}
           </Popover>
         </div>
         <div className='flex flex-1 justify-end'>
 
           <PaginationItem>
-            <PaginationNext href="#" onClick={()=>table.nextPage()} />
+            <PaginationNext
+              href="#"
+              onClick={(e) => {
+                e.preventDefault()
+                table.nextPage()
+              }}
+              className={!table.getCanNextPage() ? "pointer-events-none opacity-50" : ""}
+            />
           </PaginationItem>
         </div>
       </PaginationContent>
@@ -352,10 +362,12 @@ type SortOption = "date" | "amount" | "category"
 
 
 function RouteComponent() {
-  return <div className='h-screen w-full p-8'>
-    <p className='text-large font-bold'>Transactions</p>
-    
-    <SimpleTable/>
-    
+  return (
+    <div className='w-full p-8 flex flex-col h-full'>
+      <p className='text-large font-bold'>Transactions</p>
+      <div className='flex-1 overflow-auto'>
+        <SimpleTable />
+      </div>
     </div>
+  )
 }

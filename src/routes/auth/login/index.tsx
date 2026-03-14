@@ -11,6 +11,7 @@ import {zodResolver} from "@hookform/resolvers/zod"
 import { useForm, type UseFormWatch } from 'react-hook-form'
 import {z} from "zod"
 import { Button } from '@/components/ui/button'
+import { useNavigate } from '@tanstack/react-router'
 
 export const Route = createFileRoute('/auth/login/')({
   component: RouteComponent,
@@ -22,6 +23,7 @@ const formSchema = z.object({
 })
 
 export function LoginForm(){
+    const navigate = useNavigate()
     const form = useForm<z.infer<typeof formSchema>>({
         resolver: zodResolver(formSchema),
         defaultValues:{
@@ -31,6 +33,8 @@ export function LoginForm(){
     })
     function onSubmit(values:z.infer<typeof formSchema>){
         console.log(values)
+        navigate({to:"/"})
+
     }
     return (
             <Form {...form}>

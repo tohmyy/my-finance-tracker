@@ -1,7 +1,7 @@
 import { Link } from '@tanstack/react-router'
 
 import { useState } from 'react'
-import { Home, Menu, X, Hamburger, LogIn, HomeIcon, HouseIcon, ArrowDownUpIcon, ChartPieIcon, ReceiptTextIcon, DollarSign, ArrowRightIcon, ArrowLeftIcon } from 'lucide-react'
+import { Home, Menu, X, Hamburger, LogIn, HomeIcon, HouseIcon, ArrowDownUpIcon, ChartPieIcon, ReceiptTextIcon, DollarSign, ArrowRightIcon, ArrowLeftIcon, DoorClosed } from 'lucide-react'
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(true)
@@ -29,7 +29,7 @@ export default function Header() {
 
 {/* Mobile header */}
 
-      <header className="flex md:hidden w-full pt-3 absolute bottom-0 justify-around bg-gray-900 text-gray-300 shadow-lg rounded-t-2xl z-50">
+      <header className="fixed inset-x-0 bottom-0 z-50 flex h-20 md:hidden justify-around rounded-t-2xl bg-gray-900 pt-3 text-gray-300 shadow-lg">
 
         <Link 
           to="/dashboard"
@@ -174,7 +174,7 @@ export default function Header() {
           {/* Demo Links End */}
         </nav>
 
-        <nav className="py-4 px-8 flex flex-row my-6 overflow-y-auto">
+        <nav className="py-4 px-4 flex flex-col my-6 overflow-y-auto">
           {/* <Link
             to="/auth/login"
 
@@ -187,7 +187,17 @@ export default function Header() {
             <LogIn size={20} />
             <span className="font-medium">Login</span>
           </Link> */}
+          <Link to='/auth/login'>
+            <button className='py-2 text-gray-300 hover:text-gray-100 transition-colors cursor-pointer'>
+              <div className='flex gap-2'>
 
+                <DoorClosed size={24}/>
+                <span className={`font-medium ${isOpen ? "" : "hidden"}`}>
+                  Sign Out
+                </span>
+              </div>
+            </button>
+          </Link>
 
           <button
           onClick={() => setIsOpen(!isOpen)}
@@ -195,7 +205,7 @@ export default function Header() {
           aria-label="Open menu"
         >{
           isOpen ? 
-          <div className='flex'>
+          <div className='flex gap-2'>
             <ArrowLeftIcon size={24}/> 
             <span className={`font-medium ${isOpen ? "" : "hidden"}`}>Minimize Menu</span> 
           </div>        
